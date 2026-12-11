@@ -8,8 +8,6 @@ Telegram-бот на aiogram показывает актуальные и ист
 - `scripts/download_archive.py` — загрузка годового архива USD, EUR и CNY;
 - `data/archive/` — сохранённый пример архива курсов;
 - `.env.example` — шаблон переменных окружения;
-- `GITHUB_PUSH_PLAN.md` — последовательность коммитов и отправки проекта в GitHub;
-- `ОТЧЕТ.md` — описание лабораторной и подготовка к защите.
 
 ## Требования
 
@@ -82,7 +80,5 @@ lab4_r/
 │   └── storage.py                 # пользовательские настройки SQLite
 ├── .env.example
 ├── requirements.txt
-├── ОТЧЕТ.md
-└── GITHUB_PUSH_PLAN.md
 ```
 
